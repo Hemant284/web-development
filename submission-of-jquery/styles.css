@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+}
+
+* { box-sizing: border-box; }
+body { max-width: 1000px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+header, main, section { display: block; }
+header { margin-bottom: 2rem; }
+h1 { margin-bottom: .35rem; }
+.eyebrow, .muted { color: #5b6578; }
+section, .card, .banner, .person, .post, .widget {
+  background: #fff; border: 1px solid #dce3ee; border-radius: 12px; padding: 1rem;
+}
+section { margin: 1rem 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .75rem; }
+.row, .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+button, input, select { font: inherit; }
+button { cursor: pointer; border: 0; border-radius: 8px; padding: .55rem .85rem; background: #2457c5; color: white; }
+button.secondary { background: #536176; }
+input, select { padding: .55rem; border: 1px solid #abb6c7; border-radius: 7px; }
+.product, .faq-item, .team-member, .course, .topic, .post-item { margin: .6rem 0; }
+.product { position: relative; }
+.product-details { display: none; }
+.favorite { background: transparent; color: #d04444; padding: .2rem .4rem; font-size: 1.25rem; }
+.selected { outline: 3px solid #f5bb36; }
+.discount { border-color: #e87934; background: #fff5ed; }
+.out { color: #a21d32; }
+.question { display: block; color: #2457c5; font-weight: 650; cursor: pointer; }
+.answer { display: none; padding: .6rem; background: #f2f5fb; }
+.banner { margin: .7rem 0; }
+.team-member { display: block; }
+.reports { margin-left: 1.25rem; }
+.contact { display: none; color: #536176; }
+.department { margin: .8rem 0; padding: .8rem; border: 1px dashed #9aa8bd; border-radius: 10px; }
+.invalid { border: 2px solid #ce3344 !important; }
+.success { color: #14743b; font-weight: 650; }
+.error { color: #a21d32; }
+.modal { display: none; position: fixed; inset: 0; background: #1119; place-items: center; }
+.modal-content { max-width: 420px; margin: 10vh auto; background: white; border-radius: 12px; padding: 1.5rem; }
+.tooltip { position: relative; }
+.tooltip:hover::after { content: attr(data-tip); position: absolute; left: 0; top: 100%; padding: .35rem .5rem; background: #172033; color: white; border-radius: 5px; z-index: 2; white-space: nowrap; }
+.active-widget { outline: 3px solid #2457c5; }
+[hidden] { display: none !important; }

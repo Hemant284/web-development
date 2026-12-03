@@ -1,0 +1,23 @@
+{
+  "users": [
+    { "id": 1, "name": "Avery Chen" },
+    { "id": 2, "name": "Sam Rivera" },
+    { "id": 3, "name": "Riley Park" },
+    { "id": 4, "name": "Jordan Lee" },
+    { "id": 5, "name": "Taylor Morgan" }
+  ],
+  "orders": [
+    { "id": 201, "userId": 1, "total": 62.5 },
+    { "id": 202, "userId": 2, "total": 38 },
+    { "id": 203, "userId": 3, "total": 119.25 },
+    { "id": 204, "userId": 4, "total": 24 },
+    { "id": 205, "userId": 5, "total": 87 }
+  ],
+  "products": [
+    { "id": 301, "name": "Ceramic Mug", "price": 12 },
+    { "id": 302, "name": "Desk Lamp", "price": 38 },
+    { "id": 303, "name": "Canvas Tote", "price": 18 },
+    { "id": 304, "name": "Notebook", "price": 9 },
+    { "id": 305, "name": "Water Bottle", "price": 20 }
+  ]
+}

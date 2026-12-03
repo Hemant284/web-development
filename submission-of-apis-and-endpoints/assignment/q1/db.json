@@ -1,0 +1,10 @@
+{
+  "products": [
+    { "id": 1, "name": "Ceramic Travel Mug", "price": 18.5, "image": "https://placehold.co/160x110?text=Travel+Mug" },
+    { "id": 2, "name": "Desk Lamp", "price": 42, "image": "https://placehold.co/160x110?text=Desk+Lamp" },
+    { "id": 3, "name": "Canvas Tote Bag", "price": 15.75, "image": "https://placehold.co/160x110?text=Tote+Bag" },
+    { "id": 4, "name": "Wireless Headphones", "price": 79.99, "image": "https://placehold.co/160x110?text=Headphones" },
+    { "id": 5, "name": "Notebook Set", "price": 12, "image": "https://placehold.co/160x110?text=Notebook" },
+    { "id": 6, "name": "Steel Water Bottle", "price": 24.5, "image": "https://placehold.co/160x110?text=Bottle" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "users": [
+    { "id": 1, "name": "Alex Morgan", "email": "alex@example.com" },
+    { "id": 2, "name": "Jamie Patel", "email": "jamie@example.com" },
+    { "id": 3, "name": "Morgan Lee", "email": "morgan@example.com" },
+    { "id": 4, "name": "Riley Chen", "email": "riley@example.com" },
+    { "id": 5, "name": "Casey Taylor", "email": "casey@example.com" }
+  ]
+}

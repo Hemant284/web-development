@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    { "id": 1, "title": "Review project brief", "priority": "high", "completed": false },
+    { "id": 2, "title": "Prepare wireframes", "priority": "medium", "completed": false },
+    { "id": 3, "title": "Update documentation", "priority": "low", "completed": true },
+    { "id": 4, "title": "Test checkout flow", "priority": "high", "completed": true },
+    { "id": 5, "title": "Schedule team review", "priority": "medium", "completed": false },
+    { "id": 6, "title": "Organize design assets", "priority": "low", "completed": false }
+  ]
+}
